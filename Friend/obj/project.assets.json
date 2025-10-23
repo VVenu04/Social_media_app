@@ -4257,11 +4257,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\UT010034\\Desktop\\23.10.2025\\GROUP-A\\Friend\\Friend.csproj",
+      "projectUniqueName": "C:\\Users\\UT010034\\Desktop\\New folder\\GROUP-A\\Friend\\Friend.csproj",
       "projectName": "Friend",
-      "projectPath": "C:\\Users\\UT010034\\Desktop\\23.10.2025\\GROUP-A\\Friend\\Friend.csproj",
+      "projectPath": "C:\\Users\\UT010034\\Desktop\\New folder\\GROUP-A\\Friend\\Friend.csproj",
       "packagesPath": "C:\\Users\\UT010034\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\UT010034\\Desktop\\23.10.2025\\GROUP-A\\Friend\\obj\\",
+      "outputPath": "C:\\Users\\UT010034\\Desktop\\New folder\\GROUP-A\\Friend\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\UT010034\\AppData\\Roaming\\NuGet\\NuGet.Config",
